@@ -1,0 +1,23 @@
+姓名: 名称：C/C++CI
+
+在……之上:
+推:
+分支机构: [分支：["oneplus/sm8650_u_14.0.0_oneplus12"]"oneplus/sm8650_u_14.0.0_oneplus12" ]
+pull_request:
+分支机构: [分支：["oneplus/sm8650_u_14.0.0_oneplus12"]"oneplus/sm8650_u_14.0.0_oneplus12" ]
+
+工作:
+建立:
+
+run-on: 连续的:ubuntu-最新
+
+步骤:
+    - uses: -使用：操作/结帐@v4
+    - 姓名: -名称：configure
+跑: 运行：./configure
+    - 姓名: -名称：make
+跑: 运行：make
+    - 姓名: -名称：进行检查
+跑: 运行：进行检查
+    - 姓名: -名称：make distcheck
+跑: 运行：生成distcheck
